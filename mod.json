@@ -1,0 +1,30 @@
+{
+	"geode": "6.1.0",
+	"gd": { "win": "2.2091" },
+	"id": "customgo.custom-go-indicator",
+	"name": "Custom Go Indicator",
+	"version": "v1.0.0",
+	"developer": "CustomGo",
+	"description": "Marcas personalizadas por nivel en la barra de progreso",
+	"tags": ["interface", "customization"],
+	"settings": {
+		"manage": {
+			"type": "button",
+			"name": "Indicadores",
+			"description": "Edita los predeterminados o los del nivel que estas jugando.",
+			"buttons": { "defaults": "Predeterminados", "level": "Nivel actual" }
+		},
+		"enabled": { "type": "bool", "name": "Mostrar indicadores", "default": true },
+		"use-defaults": {
+			"type": "bool", "name": "Usar predeterminados",
+			"description": "Aplica la configuracion global a los niveles sin configuracion propia.",
+			"default": true
+		},
+		"global-scale": { "type": "float", "name": "Escala general", "default": 1.0, "min": 0.5, "max": 2.0, "control": { "slider": true } },
+		"global-opacity": { "type": "float", "name": "Opacidad general", "default": 1.0, "min": 0.1, "max": 1.0, "control": { "slider": true } },
+		"animations": { "type": "bool", "name": "Animacion de entrada", "default": true },
+		"pulse": { "type": "bool", "name": "Pulso al alcanzar", "default": true },
+		"hide-on-pause": { "type": "bool", "name": "Ocultar en pausa", "default": false },
+		"pause-button": { "type": "bool", "name": "Boton en el menu de pausa", "default": true }
+	}
+}
